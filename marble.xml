@@ -11,6 +11,6 @@
   <project path="kernel/xiaomi/sm8450-modules" name="marble-devs/android_kernel_xiaomi_sm8450-modules" remote="github" revision="lineage-24.0" />
 
   <!-- Proprietary vendor files -->
-  <project path="vendor/xiaomi/marble" name="TheMuppets/proprietary_vendor_xiaomi_marble" remote="github" revision="lineage-24.0" />
-  <project path="vendor/xiaomi/sm8450-common" name="TheMuppets/proprietary_vendor_xiaomi_sm8450-common" remote="github" revision="lineage-24.0" />
+  <project path="vendor/xiaomi/marble" name="marble-devs/proprietary_vendor_xiaomi_marble" remote="github" revision="lineage-24.0" />
+  <project path="vendor/xiaomi/sm8450-common" name="marble-devs/proprietary_vendor_xiaomi_sm8450-common" remote="github" revision="lineage-24.0" />
 </manifest>
