@@ -2,21 +2,21 @@
 <manifest>
   <!-- Platform overrides -->
   <remove-project name="LineageOS/android_frameworks_base" />
-  <project path="frameworks/base" name="marble-devs/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" revision="lineage-24.0" />
+  <project path="frameworks/base" name="lineage-marble-devs/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" revision="lineage-24.0" />
   <remove-project name="LineageOS/android_frameworks_native" />
-  <project path="frameworks/native" name="marble-devs/android_frameworks_native" groups="pdk,sysui-studio" remote="github" revision="lineage-24.0" />
+  <project path="frameworks/native" name="lineage-marble-devs/android_frameworks_native" groups="pdk,sysui-studio" remote="github" revision="lineage-24.0" />
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
-  <project path="hardware/lineage/interfaces" name="marble-devs/android_hardware_lineage_interfaces" remote="github" revision="lineage-24.0" />
+  <project path="hardware/lineage/interfaces" name="lineage-marble-devs/android_hardware_lineage_interfaces" remote="github" revision="lineage-24.0" />
 
   <!-- Device and shared hardware -->
-  <project path="device/xiaomi/marble" name="marble-devs/android_device_xiaomi_marble" remote="github" revision="lineage-24.0" />
-  <project path="hardware/xiaomi" name="marble-devs/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
+  <project path="device/xiaomi/marble" name="lineage-marble-devs/android_device_xiaomi_marble" remote="github" revision="lineage-24.0" />
+  <project path="hardware/xiaomi" name="lineage-marble-devs/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
 
   <!-- Kernel -->
-  <project path="kernel/xiaomi/sm8450" name="marble-devs/android_kernel_xiaomi_sm8450" remote="github" revision="lineage-24.0" />
-  <project path="kernel/xiaomi/sm8450-devicetrees" name="marble-devs/android_kernel_xiaomi_sm8450-devicetrees" remote="github" revision="lineage-24.0" />
-  <project path="kernel/xiaomi/sm8450-modules" name="marble-devs/android_kernel_xiaomi_sm8450-modules" remote="github" revision="lineage-24.0" />
+  <project path="kernel/xiaomi/sm8450" name="lineage-marble-devs/android_kernel_xiaomi_sm8450" remote="github" revision="lineage-24.0" />
+  <project path="kernel/xiaomi/sm8450-devicetrees" name="lineage-marble-devs/android_kernel_xiaomi_sm8450-devicetrees" remote="github" revision="lineage-24.0" />
+  <project path="kernel/xiaomi/sm8450-modules" name="lineage-marble-devs/android_kernel_xiaomi_sm8450-modules" remote="github" revision="lineage-24.0" />
 
   <!-- Proprietary vendor files -->
-  <project path="vendor/xiaomi/marble" name="marble-devs/proprietary_vendor_xiaomi_marble" remote="github" revision="lineage-24.0" />
+  <project path="vendor/xiaomi/marble" name="lineage-marble-devs/proprietary_vendor_xiaomi_marble" remote="github" revision="lineage-24.0" />
 </manifest>
