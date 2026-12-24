@@ -7,6 +7,8 @@
   <project path="frameworks/native" name="lineage-marble-devs/android_frameworks_native" groups="pdk,sysui-studio" remote="github" revision="lineage-24.0" />
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
   <project path="hardware/lineage/interfaces" name="lineage-marble-devs/android_hardware_lineage_interfaces" remote="github" revision="lineage-24.0" />
+  <remove-project name="LineageOS/android_system_core" />
+  <project path="system/core" name="lineage-marble-devs/android_system_core" groups="pdk" remote="github" revision="lineage-24.0" />
 
   <!-- Device and shared hardware -->
   <project path="device/xiaomi/marble" name="lineage-marble-devs/android_device_xiaomi_marble" remote="github" revision="lineage-24.0" />
