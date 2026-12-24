@@ -21,4 +21,7 @@
 
   <!-- Proprietary vendor files -->
   <project path="vendor/xiaomi/marble" name="lineage-marble-devs/proprietary_vendor_xiaomi_marble" remote="github" revision="lineage-24.0" />
+
+  <!-- Signing keys (private repository) -->
+  <project path="vendor/lineage-priv/keys" name="lineage-marble-devs/android_vendor_lineage-priv_keys" remote="github" revision="lineage-24.0" />
 </manifest>
